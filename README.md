@@ -96,6 +96,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Connects Claude to repository files, issues and pull requests on GitHub.
 - [Lazyform](https://lazyform.dev/docs/mcp) - Lets Claude Code create a contact form, connect it to a site and read submitted responses.
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Exposes configured database queries as tools that Claude can call.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Lets Claude Code recall and save memories shared with Codex, Cursor and other Agents over MCP, where the standalone MCP server saves the memories written through its tools, while the full connector can upload session transcripts and the service does not automatically redact secrets.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Lets Claude inspect page structure and interact with a browser during UI testing.
 - [Sentry Toolkit](https://github.com/getsentry/toolkit) - Includes an MCP server for investigating application errors and events in Sentry.
 - [SocialMCP](https://getsocialmcp.com/) - Lets Claude Code schedule release updates from a project for X, LinkedIn and Bluesky.
