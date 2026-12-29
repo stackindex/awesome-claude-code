@@ -100,6 +100,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Lets Claude inspect page structure and interact with a browser during UI testing.
 - [Sentry Toolkit](https://github.com/getsentry/toolkit) - Includes an MCP server for investigating application errors and events in Sentry.
 - [SocialMCP](https://getsocialmcp.com/) - Lets Claude Code schedule release updates from a project for X, LinkedIn and Bluesky.
+- [Zipline](https://zipline.fast/docs/mcp) - Lets Claude Code list GitHub Actions runs on Zipline runners, read job logs and rerun failed jobs.
 
 ## Project Workflows
 
